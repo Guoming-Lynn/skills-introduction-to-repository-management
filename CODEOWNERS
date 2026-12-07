@@ -1,0 +1,13 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @Guoming-Lynn
+/src/backend/database.py      @Guoming-Lynn
+/src/backend/routers/auth.py  @Guoming-Lynn
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @Guoming-Lynn
+
+
+
+
+
+
